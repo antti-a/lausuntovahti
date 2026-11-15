@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Helsinki
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
 UID:2d049d628791@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:Ämmässuon–Kulmakorven alueen vesien yhteistarkkailuohjelman pä
@@ -32,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ca281bbd2c9b@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:JMV-Research Oy\, kelluvien talojen rakentaminen Verkkosaaren edust
@@ -50,7 +50,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b7c067aa9fce@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Ämmässuon jätteenkäsittelylaitoksen ympäristöluvan muuttamine
@@ -69,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de042444f9cc@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Halkotie ja Hirsipuisto (002491) sekä Linnankalliontie (002303)\, 
@@ -88,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7f912081643b@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Vantaan Energia Oy\, Långmossebergenin jätevoimalan ympäristölu
@@ -107,7 +107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:27c677bddff3@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Kaava N216 Asemanseudun I asemakaava\, vireilletulo ja OAS (Vihti)
@@ -125,7 +125,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dd503ffb206d@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Östersundomin osayleiskaavaehdotus (nro 12583) (Helsinki)
@@ -145,7 +145,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fba6a0f5545b@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Nurmijärven rakennusjärjestysehdotus (Nurmijärvi)
@@ -163,7 +163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d65d7e30f67a@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Mankkaan opettaja-asuntola (240307)\, asemakaavan muutos\, OAS (Esp
@@ -183,7 +183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:212ea730db12@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Pitkänkallionkuja (230903)\, Haukilahti\, asemakaavan muutos\, OAS
@@ -201,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b9ac46478bc4@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Asfalttikallio Oy:n yhteislupahakemus (maa-aines- ja ympäristölup
@@ -223,7 +223,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7a23945c44@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Vesiliikennelain mukainen esitys 10 km/h nopeusrajoituksesta Kitön
@@ -241,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:51052fb76938@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Sahanmäen lämpölaitoksen ympäristöluvan muuttaminen ja aloitta
@@ -260,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c7899e209e8c@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Riihimäen keskustan yleissuunnitelma ja suunnitteluperiaatteet\, l
@@ -279,7 +279,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:40a90e4e0112@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Klaukkala\, Teollisuustie 2 (3-356) asemakaavan muutosehdotus (Nurm
@@ -297,7 +297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9cfc30d5eef4@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Mellunkylä\, Panosaukio 1 ja Sankkikuja 3\, asemakaavaehdotus (nro
@@ -317,7 +317,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:163d8c198d2c@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Kaartinkaupunki\, Eteläesplanadi 10\, asemakaavaehdotus (nro 13052
@@ -337,7 +337,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3a02047829ee@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Maisematyölupahakemus\, metsänhoidolliset harvennushakkuut\, Peri
@@ -353,7 +353,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0e0ee2882e72@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:Maisematyölupahakemus\, metsänhoidollinen hakkuu\, Kylänpää\, 
@@ -369,7 +369,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e6a530bb53f5@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Haaran vesiosuuskunnan vesihuollon toiminta-alue\, ehdotus (Nurmij
@@ -387,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:043d5f5c05c1@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Nukarin jätevesiosuuskunnan vesihuollon toiminta-alue\, ehdotus (N
@@ -405,7 +405,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:de7e71c03570@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Urheilukadun silta ja sen katuyhteys\, asemakaava- ja asemakaavamuu
@@ -424,7 +424,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1739b15b9470@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Maa-aines- ja ympäristölupahakemus\, RTA-Yhtiöt Oy\, Kormu (Lopp
@@ -444,7 +444,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af4ee2df1232@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Kiltaveljenmäki (610600) asemakaava ja asemakaavan muutos\, ehdotu
@@ -462,7 +462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d29b38a89d24@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Ympäristölupahakemus\, Vantaan kaupunki\, Pitkäsentie 23 (Vantaa
@@ -480,7 +480,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:22452c44e94c@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Ympäristönsuojelu- ja maa-aineslain asia\, Rudus Oy (Vantaa)
@@ -497,7 +497,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:64e712a0a1df@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Bastukärrin alueen toiminnan muuttaminen\, Rudus Oy\, Sipoo (ympä
@@ -517,7 +517,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9cb476f79e64@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Etelä-Koivurinne (002483) ja Tiilipojanlenkki 4 (002660)\, asemaka
@@ -537,7 +537,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f49612978422@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Ohtolankatu 17 (002563) asemakaavamuutosehdotus\, Koivuhaka (Vantaa
@@ -554,7 +554,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6e9aa8777c28@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Pääkaupunkiseudun Junakalusto Oy\, Kehäradan varikon ympäristö
@@ -574,7 +574,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c131ca64e379@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Ympäristölupahakemus ja maa-aineslupahakemus\, Rappukallio\, Rudu
@@ -594,7 +594,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6264b6aa5e9c@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Kiinteistö Oy Kulosaaren Casino\, kelluvan paviljonkirakennuksen r
@@ -613,7 +613,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ca8ca439d6ab@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Rajamäki\, Puistotie 13–15 ja Kirkonkylä\, Krannila NYK ja luki
@@ -631,7 +631,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfc577f15cbb@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Fermion Oy\, Espoon koetehdas\, ympäristöluvan muuttaminen (YSL 8
@@ -652,7 +652,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:04f962c06f53@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:S27 Kallbäck I:n asemakaava ja asemakaavan muutos vireille\, OAS n
@@ -670,7 +670,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1f14287832bc@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Oskarintie (17:039) asemakaavamuutoksen ehdotus\, Hyvinkääkylä (
@@ -690,7 +690,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:92c3feadfacf@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Mustamännistön pohjoisosa (03:026) asemakaavamuutoksen ehdotus uu
@@ -710,7 +710,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef9e36edc1e8@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Iivisniemen päiväkodit (440105)\, Kaitaa\, asemakaavan muutos\, O
@@ -728,7 +728,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6293b9ba7654@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Kaartinkaupunki\, Esplanadien katu- ja puistoalueet\, asemakaavaehd
@@ -748,7 +748,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f34b49706268@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Espoon vesihuollon toiminta-alue 2026 ja huleveden viemäröintialu
@@ -769,7 +769,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:39ce6b8e3a03@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Asumista Rälssitien ja Äyritien risteykseen (002571)\, asemakaava
@@ -787,7 +787,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4fe70a3279fa@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Liikenteen palvelualueen rakentaminen valtatien 3 ja maantien 132 e
@@ -806,7 +806,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:72e5a91bc1a4@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Keskusmetsän yleissuunnitelma nähtävillä (Kirkkonummi)
@@ -825,7 +825,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5037e5a784d0@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Circulation Oy\, Helsingin kierrätyslaitoksen ympäristöluvan muu
@@ -844,7 +844,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2c6c329f75@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Klaukkalan Sudentullin datakeskus\, YVA-ohjelma uudelleen kuulutett
@@ -864,7 +864,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5a87dc44841a@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Kirkonkylä\, Helsingintien varsi k2001 (2-254)\, asemakaavan muuto
@@ -883,7 +883,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fd822fff53e9@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Tuusulan itäväylän työpaikka-alue (3580) asemakaava ja asemakaa
@@ -904,7 +904,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:762004ca82ee@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Helsingin kaupunki\, Malminkentän esirakentamiseen liittyvän jät
@@ -925,7 +925,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8ec82bab27bf@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Kallio\, Ensi linja 1\, asemakaavaehdotus (nro 13058) (Helsinki)
@@ -943,8 +943,28 @@ CATEGORIES:medium,asemakaava
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8fc9a43ea49f@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Vuosaari\, Leppäniementie 12\, asemakaavaehdotus (nro 13028) (Hels
+ inki)
+DESCRIPTION:Asemakaavaehdotus korttelin 5434 tontille sekä viereisille vir
+ kistys- ja vesialueille Vuosaaressa\, Helsinki\; koskee ranta- ja vesialue
+ ita ja hulevesiä.\n\nTyyppi: asemakaava | Toimenpide: muistutus | Priorit
+ eetti: medium (pisteet 3)\nKunta: Helsinki\nJulkaistu: 2026-11-09 | Määr
+ äpäivä: 8.12.2026\nLähde: kunta_helsinki\nLinkki: https://paatokset.he
+ l.fi/fi/kuulutukset-ja-ilmoitukset/asemakaava-nahtavilla-vuosaari-leppanie
+ mentie-12\nPerustelut: water (summary only): hulevesi*\; action muistutus:
+  +1\; kunta match
+URL:https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/asemakaava-nahta
+ villa-vuosaari-leppaniementie-12
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:272b8d1354bd@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Laaksokatu 10 ja 12\, asemakaavan muutosehdotus nähtäville (Järv
@@ -965,7 +985,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3547459d942@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Ympäristölupahakemus\, Vantaan kaupunki\, betonijätteen hyödynt
@@ -985,7 +1005,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1280e04cf1d3@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Luonnontilaisten lähteiden ja norojen vaarantamiskiellosta poikkea
@@ -1004,8 +1024,202 @@ CATEGORIES:high,vesilupa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:57e7e933ccc7@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Herttoniemi\, Tammisalo\, asemakaavaehdotus (nro 13003) (Helsinki)
+DESCRIPTION:Koko Tammisalon asemakaavaehdotus kortteleineen sekä katu-\, p
+ uisto-\, venesatama- ja vesialueineen\, Helsinki\; koskee laajasti rantoja
+ \, vesialueita ja hulevesiä.\n\nTyyppi: asemakaava | Toimenpide: muistutu
+ s | Prioriteetti: medium (pisteet 3)\nKunta: Helsinki\nJulkaistu: 2026-11-
+ 12 | Määräpäivä: 11.12.2026\nLähde: kunta_helsinki\nLinkki: https://
+ paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/asemakaava-nahtavilla-hertt
+ oniemi-tammisalo\nPerustelut: water (summary only): hulevesi*\; action mui
+ stutus: +1\; kunta match
+URL:https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/asemakaava-nahta
+ villa-herttoniemi-tammisalo
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02a5a08976dc@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Kirkonkylä\, Rajamäentie 230 (2-256)\, asemakaava vireille\, OAS 
+ ja valmisteluaineisto (Nurmijärvi)
+DESCRIPTION:Asemakaava Esko Valtee Oy:n ympäristöhuoltoliiketoiminnan sä
+ ilyttämiseksi ja laajentamiseksi Rajamäentien varrella\, Nurmijärvi\; j
+ ätehuoltotoiminnan hulevedet ja mahdolliset pohjavesivaikutukset.\n\nTyyp
+ pi: asemakaava | Toimenpide: mielipide | Prioriteetti: medium (pisteet 3)\
+ nKunta: Nurmijärvi\nJulkaistu: 2026-11-09 | Määräpäivä: 11.12.2026\n
+ Lähde: kunta_nurmijarvi\nLinkki: https://nurmijarvi10.oncloudos.com/kuulu
+ tus/202676529.PDF\nPerustelut: water (summary only): pohjavesi*\, hulevede
+ *\; action mielipide: +1\; kunta match
+URL:https://nurmijarvi10.oncloudos.com/kuulutus/202676529.PDF
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e21a32b6cd1@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Kaava Oj20\, Ojakkalan itäosan asemakaava ja asemakaavamuutos\, vi
+ reilletulo ja OAS (Vihti)
+DESCRIPTION:Ojakkalan taajaman itäosan asemakaava vt 25:n ja Hanko–Hyvin
+ kää-radan välissä\, Vihti\; kaava vaikuttaa hulevesien hallintaan.\n\n
+ Tyyppi: asemakaava | Toimenpide: mielipide | Prioriteetti: medium (pisteet
+  3)\nKunta: Vihti\nJulkaistu: 2026-11-11 | Määräpäivä: 11.12.2026\nL
+ ähde: kunta_vihti\nLinkki: https://vihti.oncloudos.com/cgi/DREQUEST.PHP?p
+ age=announcement&id=19B7CD59XCB50X46B4X93DBXC29F9CB33FE3\nPerustelut: wate
+ r (summary only): hulevesi*\; action mielipide: +1\; kunta match
+URL:https://vihti.oncloudos.com/cgi/DREQUEST.PHP?page=announcement&id=19B7C
+ D59XCB50X46B4X93DBXC29F9CB33FE3
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2edd480e155f@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Mårtensbyn kylämäki (442800)\, asemakaava ja asemakaavan muutos\
+ , OAS (Espoo)
+DESCRIPTION:Asemakaavan OAS Kaitaalla Hannuksentien ja Kaitaantien väliss
+ ä\, Espoo\; kaava vaikuttaa hulevesien hallintaan.\n\nTyyppi: asemakaava 
+ | Toimenpide: mielipide | Prioriteetti: medium (pisteet 3)\nKunta: Espoo\n
+ Julkaistu: 2026-11-11 | Määräpäivä: 15.12.2026\nLähde: kunta_espoo\n
+ Linkki: https://www.espoo.fi/fi/artikkelit/kuulutus-kaavoja-nahtavilla-111
+ 12026\nPerustelut: water (summary only): hulevesi*\; action mielipide: +1\
+ ; kunta match
+URL:https://www.espoo.fi/fi/artikkelit/kuulutus-kaavoja-nahtavilla-11112026
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25e50d77652c@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Uintiportti (410512)\, asemakaavan muutos\, OAS (Espoo)
+DESCRIPTION:Asemakaavan muutoksen OAS Espoonlahden uimahallin ja päiväkod
+ in tonteille\; kaava vaikuttaa hulevesien hallintaan.\n\nTyyppi: asemakaav
+ a | Toimenpide: mielipide | Prioriteetti: medium (pisteet 3)\nKunta: Espoo
+ \nJulkaistu: 2026-11-11 | Määräpäivä: 15.12.2026\nLähde: kunta_espoo
+ \nLinkki: https://www.espoo.fi/fi/artikkelit/kuulutus-kaavoja-nahtavilla-1
+ 1112026#uintiportti\nPerustelut: water (summary only): hulevesi*\; action 
+ mielipide: +1\; kunta match
+URL:https://www.espoo.fi/fi/artikkelit/kuulutus-kaavoja-nahtavilla-11112026
+ #uintiportti
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe1add58290d@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Löylytie (613701)\, asemakaavan muutosehdotus\, Kaupunginkallio (E
+ spoo)
+DESCRIPTION:Asemakaavan muutosehdotus\, joka mahdollistaa pientaloja rakent
+ amattomalle yleisten rakennusten korttelialueelle Löylytie 16:ssa\, Espoo
+ \; kaava vaikuttaa hulevesien hallintaan.\n\nTyyppi: asemakaava | Toimenpi
+ de: muistutus | Prioriteetti: medium (pisteet 3)\nKunta: Espoo\nJulkaistu:
+  2026-11-11 | Määräpäivä: 15.12.2026\nLähde: kunta_espoo\nLinkki: ht
+ tps://www.espoo.fi/fi/artikkelit/kuulutus-kaavoja-nahtavilla-11112026#loyl
+ ytie\nPerustelut: water (summary only): hulevesi*\; action muistutus: +1\;
+  kunta match
+URL:https://www.espoo.fi/fi/artikkelit/kuulutus-kaavoja-nahtavilla-11112026
+ #loylytie
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e89415a59c1a@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Munkkiniemi\, Kuusisaarenkuja 1–5 ja 7\, asemakaavaehdotus (nro 1
+ 3037) (Helsinki)
+DESCRIPTION:Asemakaavaehdotus Kuusisaaren tonteille sekä puisto- ja vesial
+ ueille\, Helsinki\; koskee ranta- ja vesialueita ja hulevesien hallintaa.\
+ n\nTyyppi: asemakaava | Toimenpide: muistutus | Prioriteetti: medium (pist
+ eet 3)\nKunta: Helsinki\nJulkaistu: 2026-11-13 | Määräpäivä: 15.12.20
+ 26\nLähde: kunta_helsinki\nLinkki: https://paatokset.hel.fi/fi/kuulutukse
+ t-ja-ilmoitukset/asemakaava-nahtavilla-munkkiniemi-kuusisaarenkuja-1-5-ja-
+ 7\nPerustelut: water (summary only): hulevesi*\; action muistutus: +1\; ku
+ nta match
+URL:https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/asemakaava-nahta
+ villa-munkkiniemi-kuusisaarenkuja-1-5-ja-7
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:414415bfdc98@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Ämmässuon ekoteollisuuskeskuksen toiminnan olennainen muuttaminen
+ \, kuonabetonipalikoiden jätteeksi luokittelun päättyminen (EEJ) ja alo
+ ittamislupa\, HSY (LVV-U/101478/2026) (Espoo\, Kirkkonummi)
+DESCRIPTION:HSY hakee ympäristöluvan muutosta ja EEJ-päätöstä kuonabe
+ tonipalikoille Ämmässuolla\, Espoo\; kuonan haitta-aineiden liukeneminen
+  voi vaikuttaa pinta- ja pohjavesiin Espoonjoen valuma-alueella.\n\nTyyppi
+ : ympäristölupa | Toimenpide: muistutus | Prioriteetti: high (pisteet 5)
+ \nKunta: Espoo\, Kirkkonummi\nJulkaistu: 2026-11-11 | Määräpäivä: 18.
+ 12.2026\nLähde: kunta_kirkkonummi\nLinkki: https://ytietopalvelu.lvv.fi/f
+ i-FI/asia/3446661\nPerustelut: water (summary only): *joen\, pohjavesi*\, 
+ valuma-alue\; plan: ympäristölupa\; action muistutus: +1\; kunta match
+URL:https://ytietopalvelu.lvv.fi/fi-FI/asia/3446661
+CATEGORIES:high,ympäristölupa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:038babf8a40e@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Asemakaavan muutos vireille: Rantapuiston eteläosa ja Tervanokka (
+ 010113)\, OAS (Järvenpää)
+DESCRIPTION:Asemakaavamuutos\, joka sallisi palvelu- ja liikerakentamista T
+ uusulanjärven rannan Rantapuistoon ja Tervanokkaan\, Järvenpää\; koske
+ e järven rantaa\, hulevesiä ja virkistysrantaa.\n\nTyyppi: asemakaava | 
+ Toimenpide: mielipide | Prioriteetti: medium (pisteet 3)\nKunta: Järvenp
+ ää\nJulkaistu: 2026-11-11 | Määräpäivä: 18.12.2026\nLähde: kunta_j
+ arvenpaa\nLinkki: https://www.jarvenpaa.fi/announcement/kuulutus-5\nPerust
+ elut: water (summary only): hulevesi*\, Tuusulanjärv*\; action mielipide:
+  +1\; kunta match
+URL:https://www.jarvenpaa.fi/announcement/kuulutus-5
+CATEGORIES:medium,asemakaava
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2eea39789309@lausuntovahti
+DTSTAMP:20261115T055235Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Vireille tullut ympäristölupahakemus\, Perheyhtiö R. Ajalin Oy (
+ Pihamaa)\, Kulmakorven käsittelykenttä (Espoo)
+DESCRIPTION:Jätteenkäsittelykenttä (kevytsora\, hiekoitushiekka\, ylijä
+ ämämaat\, kompostoitu liete) suljetun kaatopaikan päällä Kulmakorvess
+ a\, Espoo\; hakemukseen sisältyy vesienkäsittelyjärjestelmän suunnitel
+ ma\, joten valumavedet ja pintavesien kuormitus ovat keskeisiä.\n\nTyyppi
+ : ympäristölupa | Toimenpide: muistutus | Prioriteetti: high (pisteet 5)
+ \nKunta: Espoo\nJulkaistu: 2026-11-11 | Määräpäivä: 21.12.2026\nLähd
+ e: kunta_espoo\nLinkki: https://www.espoo.fi/fi/artikkelit/kuulutus-vireil
+ le-tullut-ymparistolupahakemus-perheyhtio-r-ajalin-oy-kulmakorpi-espoo\nPe
+ rustelut: water (summary only): valuma\, liete\; plan: ympäristölupa\; a
+ ction muistutus: +1\; kunta match
+URL:https://www.espoo.fi/fi/artikkelit/kuulutus-vireille-tullut-ymparistolu
+ pahakemus-perheyhtio-r-ajalin-oy-kulmakorpi-espoo
+CATEGORIES:high,ympäristölupa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bdde374f3eb4@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Helen Ydinvoima Oy:n ydinvoimalaitoksen ympäristövaikutusten arvi
@@ -1027,7 +1241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:062d3cf437fb@lausuntovahti
-DTSTAMP:20261108T055301Z
+DTSTAMP:20261115T055235Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Kuuleminen ehdotuksesta Kymijoen–Suomenlahden vesienhoitosuunnite
