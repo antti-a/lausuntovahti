@@ -1,0 +1,509 @@
+{
+ "items": [
+  {
+   "source_id": "lvv_tietopalvelu",
+   "title": "Kuonan ja pohjatuhkan käsittelyn ja varastoinnin ympäristölupa ja aloittamislupa, NG Nordic Finland Oy, Espoo (HaO:n palauttama, LVV-U/19416/2026)",
+   "url": "https://ytietopalvelu.lvv.fi/fi-FI/asia/3314115",
+   "kunta": [
+    "Espoo"
+   ],
+   "type": "ympäristölupa",
+   "action": "muistutus",
+   "published": "2026-11-20",
+   "deadline": "2026-12-28",
+   "deadline_confidence": "exact",
+   "summary": "Vaasan hallinto-oikeuden LVV:lle palauttama ympäristölupahakemus kuonan ja pohjatuhkan käsittelystä ja varastoinnista Espoossa; hakemus nähtävillä 20.11.–28.12.2026. Tuhkien ja kuonan varastoinnista voi aiheutua haitta-ainepäästöjä hule- ja pohjavesiin."
+  },
+  {
+   "source_id": "lvv_kuulutukset",
+   "title": "Vesialueen ruoppaaminen ja laiturien uusiminen Haukilahden venesatamassa, Espoon kaupunki, vesilain mukainen päätös (LVV-U/68906/2026)",
+   "url": "https://ytietopalvelu.lvv.fi/fi-FI/asia/3390844",
+   "kunta": [
+    "Espoo"
+   ],
+   "type": "vesilupa",
+   "action": "päätös",
+   "published": "2026-11-17",
+   "deadline": "2026-12-28",
+   "deadline_confidence": "exact",
+   "summary": "LVV:n vesilain mukainen päätös (nro 575/2026) Haukilahden venesataman ruoppauksesta ja laiturien uusimisesta Espoon merialueella; päätös nähtävillä 17.11.–28.12.2026, valitusaika valitusosoituksen mukaan. Ruoppaus samentaa vettä ja voi levittää sedimentin haitta-aineita."
+  },
+  {
+   "source_id": "lvv_kuulutukset",
+   "title": "Pilaantuneen maaperän ja pohjaveden puhdistaminen, Hyttimestarintie 3, Espoo, Oy Anglo-Nordic Ab, päätös (LVV-U/140414/2026)",
+   "url": "https://lvv.fi/-/kuulutus-lvv-u-140414-2026-ymparistonsuojelulain-527-2014-136-n-mukainen-paatos-pilaantuneen-maaperan-ja-pohjaveden-puhdistamisesta-hyttimestarintie-3-espoo",
+   "kunta": [
+    "Espoo"
+   ],
+   "type": "muu",
+   "action": "päätös",
+   "published": "2026-11-18",
+   "deadline": "2026-12-28",
+   "deadline_confidence": "exact",
+   "summary": "LVV:n YSL 136 §:n mukainen päätös pilaantuneen maaperän ja pohjaveden puhdistamisesta Hyttimestarintie 3:ssa Espoossa; nähtävillä 18.11.–28.12.2026. Koskee pohjaveden pilaantumista ja kunnostusta."
+  },
+  {
+   "id": "062d3cf437fb",
+   "source_id": "lausuntopalvelu",
+   "title": "Kuuleminen ehdotuksesta Kymijoen–Suomenlahden vesienhoitosuunnitelmaksi ja toimenpideohjelmaksi 2028–2033",
+   "url": "https://www.ymparisto.fi/fi/osallistu-ja-vaikuta/kommentoi-vesienhoidon-suunnitelmia",
+   "kunta": [],
+   "type": "vesienhoito",
+   "action": "lausunto",
+   "published": "2026-12-01",
+   "deadline": "2027-05-31",
+   "deadline_confidence": "exact",
+   "summary": "Vesienhoitosuunnitelma- ja toimenpideohjelmaehdotukset 2028–2033 (myös Kymijoen–Suomenlahden vesienhoitoalue, johon Vantaanjoki kuuluu) kuultavana 1.12.2026–31.5.2027; palaute ensisijaisesti lausuntopalvelussa tai kirjaamo@lvv.fi, viite LVV-U/134701/2026. Keskeinen asiakirja vesistöjen tilatavoitteiden ja toimenpiteiden kannalta."
+  },
+  {
+   "source_id": "lausuntopalvelu",
+   "title": "Kuuleminen ehdotuksista tulvariskien hallintasuunnitelmiksi",
+   "url": "https://www.ymparisto.fi/fi/osallistu-ja-vaikuta/kommentoi-ehdotuksia-tulvariskialueista",
+   "kunta": [],
+   "type": "tulvariski",
+   "action": "lausunto",
+   "published": "2026-12-01",
+   "deadline": "2027-05-31",
+   "deadline_confidence": "exact",
+   "summary": "Tulvariskien hallintasuunnitelmaehdotukset (tavoitteet ja toimenpiteet, aineisto vesi.fi/trh) kuultavana 1.12.2026–31.5.2027. Koskee mm. Vantaanjoen vesistöalueen tulvariskien hallintaa ja toimenpiteiden vaikutuksia vesienhoidon tavoitteisiin."
+  },
+  {
+   "source_id": "lausuntopalvelu",
+   "title": "Ehdotus Suomen merenhoitosuunnitelman toimenpideohjelmaksi 2028–2033",
+   "url": "https://www.ymparisto.fi/fi/osallistu-ja-vaikuta/kommentoi-merenhoidon-suunnittelua",
+   "kunta": [],
+   "type": "merenhoito",
+   "action": "lausunto",
+   "published": "2026-12-01",
+   "deadline": "2027-02-28",
+   "deadline_confidence": "exact",
+   "summary": "Merenhoitosuunnitelman toimenpideohjelmaehdotus 2028–2033 ja ympäristöselostus kuultavana 1.12.2026–28.2.2027 uusi.lausuntopalvelu.fi:ssä tai kirjaamo@lvv.fi (viite LVV-U/143311/2026). Koskee Suomenlahden meriympäristön hyvän tilan saavuttamista, johon Vantaanjoen ravinnekuormitus vaikuttaa."
+  },
+  {
+   "source_id": "uudenmaan_liitto",
+   "title": "Yleisötilaisuus Tallinna-tunnelin rahtiradan, terminaalin ja varikon sekä Kiilan kiertotalousalueen suunnitelmista, Tuusula",
+   "url": "https://uudenmaanliitto.fi/yleisotilaisuus-tallinna-tunnelin-rahtiradan-ja-kiilan-kiertotalousalueen-suunnitelmista-24-11/",
+   "kunta": [
+    "Tuusula",
+    "Vantaa",
+    "Nurmijärvi"
+   ],
+   "type": "muu",
+   "action": "mielipide",
+   "published": null,
+   "deadline": null,
+   "deadline_confidence": "unknown",
+   "summary": "Uudenmaan liiton sekä Tuusulan, Vantaan ja Nurmijärven yleisötilaisuus 24.11.2026 klo 17–19 Rykmentin Talolla, jossa suunnitelmia voi kommentoida (liittyy VISIO-kaavaan). Laajat rata-, terminaali- ja kiertotalousalueet Vantaanjoen valuma-alueella vaikuttavat hulevesiin ja pohjavesiin."
+  },
+  {
+   "source_id": "kunta_tuusula",
+   "title": "Rusutjärven tekopohjavesilaitoksen Halkivahan imeytys- ja ottokaivojen koetoiminta, Tuusula (LVV-U/100976/2026)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=announcement&id=C39C439AXC0A3X455CX820BXE418C70C3EB2",
+   "kunta": [
+    "Tuusula"
+   ],
+   "type": "vesilupa",
+   "action": "muistutus",
+   "published": "2026-11-19",
+   "deadline": "2026-12-28",
+   "deadline_confidence": "exact",
+   "summary": "Keski-Uudenmaan Vesi hakee LVV:ltä vesilain mukaista lupaa Rusutjärven tekopohjavesilaitoksen Halkivahan imeytys- ja ottokaivojen koetoimintaan Tuusulassa. Hanke vaikuttaa pohjaveteen ja Rusutjärven alueen vesiin; hakemusasiakirjat ovat nähtävillä 28.12.2026 asti (asiakirjat: ytietopalvelu.lvv.fi/fi-FI/asia/3445749)."
+  },
+  {
+   "source_id": "keski_uudenmaan_ymparistokeskus",
+   "title": "Steelhouse Group Oy, ympäristöluvan rauettaminen, Emalikatu 10, Järvenpää",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=announcement&id=F02F648FX8B66X45C2X947BX286A07332AD9",
+   "kunta": [
+    "Järvenpää"
+   ],
+   "type": "ympäristölupa",
+   "action": "päätös",
+   "published": "2026-11-16",
+   "deadline": "2026-12-23",
+   "deadline_confidence": "exact",
+   "summary": "Keski-Uudenmaan ympäristölautakunta on rauettanut metallituotteiden valmistuksen ja pintakäsittelyn ympäristöluvan Järvenpäässä; valitusaika Vaasan hallinto-oikeuteen päättyy 23.12.2026. Pintakäsittelytoiminnan päättyminen voi liittyä jätevesi- ja maaperäkysymyksiin."
+  },
+  {
+   "source_id": "kunta_tuusula",
+   "title": "Liikennepuisto, Hyrylän urheilukeskus, puistosuunnitelmaehdotus (piirustus 2261)",
+   "url": "https://tuusula.oncloudos.com/cgi/DREQUEST.PHP?page=announcement&id=09458E85XAD5EX4470XB431X791777C9B6E5",
+   "kunta": [
+    "Tuusula"
+   ],
+   "type": "puistosuunnitelma",
+   "action": "muistutus",
+   "published": "2026-11-12",
+   "deadline": "2026-11-25",
+   "deadline_confidence": "exact",
+   "summary": "Ei liity veteen."
+  },
+  {
+   "source_id": "kunta_helsinki",
+   "title": "Sörnäinen, Junonkatu, asemakaavaehdotus (nro 13047)",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/asemakaava-nahtavilla-sornainen-junonkatu",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "asemakaava",
+   "action": "muistutus",
+   "published": "2026-11-19",
+   "deadline": "2026-12-18",
+   "deadline_confidence": "exact",
+   "summary": "Kalasataman Junonkadun asemakaavaehdotus, joka kattaa korttelialueiden lisäksi vesialueita. Kiinnostaa rantarakentamisen ja hulevesien hallinnan vuoksi; muistutukset 18.12.2026 klo 16 mennessä (HEL 2025-012144)."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Haaga ja Pitäjänmäki: Pitäjänmäenbaanan katu- ja puistosuunnitelmaluonnokset",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/haaga-ja-pitajanmaki-pitajanmaenbaanan-katu-ja-puistosuunnitelmaluonnoksia-esilla-1811-1122026",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "katusuunnitelma",
+   "action": "mielipide",
+   "published": "2026-11-18",
+   "deadline": "2026-12-01",
+   "deadline_confidence": "exact",
+   "summary": "Pitäjänmäenbaanan pyöräväylän katu- ja puistosuunnitelmaluonnokset Haagassa ja Pitäjänmäellä. Vesiin liittyy lähinnä katu- ja puistoalueen hulevesien kautta."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Etu-Töölö ja Taka-Töölö: katusuunnitelmaehdotus ja puistosuunnitelmaehdotus",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/etu-toolo-ja-taka-toolo-katusuunnitelmaehdotus-ja-puistosuunnitelmaehdotus-nahtavilla-1811-1122026",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "katusuunnitelma",
+   "action": "muistutus",
+   "published": "2026-11-18",
+   "deadline": "2026-12-01",
+   "deadline_confidence": "exact",
+   "summary": "Töölön katu- ja puistosuunnitelmaehdotukset. Vesiin liittyy lähinnä hulevesien kautta."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Kamppi: Fredrikinkadun katusuunnitelmaehdotus",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/kamppi-fredrikinkadun-katusuunnitelmaehdotus-nahtavilla-1811-1122026",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "katusuunnitelma",
+   "action": "muistutus",
+   "published": "2026-11-18",
+   "deadline": "2026-12-01",
+   "deadline_confidence": "exact",
+   "summary": "Ei liity veteen."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Sörnäinen: Signe Branderin terassin itäosan katusuunnitelmaluonnos ja Merihaanpuiston puistosuunnitelmaluonnos",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/sornainen-signe-branderin-terassin-itaosan-katusuunnitelmaluonnos-ja-merihaanpuiston",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "puistosuunnitelma",
+   "action": "mielipide",
+   "published": "2026-11-18",
+   "deadline": "2026-12-01",
+   "deadline_confidence": "exact",
+   "summary": "Merihaan rantapuiston ja viereisen katualueen suunnitelmaluonnokset Sörnäisissä. Voi kiinnostaa merenrannan ja hulevesien käsittelyn vuoksi."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Kallio: Fleminginkadun ympäristön katusuunnitelmaluonnokset",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/kallio-fleminginkadun-ympariston-katusuunnitelmaluonnoksia-esilla-11-24112026",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "katusuunnitelma",
+   "action": "mielipide",
+   "published": "2026-11-11",
+   "deadline": "2026-11-24",
+   "deadline_confidence": "exact",
+   "summary": "Ei liity veteen."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Lauttasaari, Vattuniemi: Vattuniemenrannan ja Vattuniemenkujan itäosan katusuunnitelmaluonnokset",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/lauttasaari-vattuniemi-vattuniemenrannan-ja-vattuniemenkujan-itaosan-katusuunnitelmaluonnoksia",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "katusuunnitelma",
+   "action": "mielipide",
+   "published": "2026-11-11",
+   "deadline": "2026-11-24",
+   "deadline_confidence": "exact",
+   "summary": "Vattuniemen rantakatujen katusuunnitelmaluonnokset Lauttasaaressa. Voi kiinnostaa rannan läheisyyden ja hulevesien vuoksi."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Oulunkylä: Jahtivoudintien katusuunnitelmaluonnos",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/oulunkyla-jahtivoudintien-katusuunnitelmaluonnos-esilla-11-24112026",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "katusuunnitelma",
+   "action": "mielipide",
+   "published": "2026-11-11",
+   "deadline": "2026-11-24",
+   "deadline_confidence": "exact",
+   "summary": "Ei liity veteen."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Pukinmäki ja Malmi: Pohjoisbaanan suunnitelmaehdotukset",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/pukinmaki-ja-malmi-pohjoisbaanan-suunnitelmaehdotuksia-nahtavilla-11-24112026",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "katusuunnitelma",
+   "action": "muistutus",
+   "published": "2026-11-11",
+   "deadline": "2026-11-24",
+   "deadline_confidence": "exact",
+   "summary": "Pohjoisbaanan pyöräväylän katu- ja puistosuunnitelmaehdotukset Pukinmäessä ja Malmilla, Vantaanjoen valuma-alueella. Vesiin liittyy lähinnä hulevesien kautta."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Vuosaari: Meri-Rastilan katujen katusuunnitelmaluonnokset",
+   "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/vuosaari-meri-rastilan-katujen-katusuunnitelmaluonnoksia-esilla-11-24112026",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "katusuunnitelma",
+   "action": "mielipide",
+   "published": "2026-11-11",
+   "deadline": "2026-11-24",
+   "deadline_confidence": "exact",
+   "summary": "Ei liity veteen."
+  },
+  {
+   "source_id": "kunta_helsinki_muut",
+   "title": "Helsingin Satama Oy, kaapelin asentaminen meren pohjaan Länsisataman alueella, vesilain mukainen päätös (LVV-U/86040/2026)",
+   "url": "https://ytietopalvelu.lvv.fi/fi-FI/asia/3420064",
+   "kunta": [
+    "Helsinki"
+   ],
+   "type": "vesilupa",
+   "action": "päätös",
+   "published": "2026-11-18",
+   "deadline": "2026-12-28",
+   "deadline_confidence": "estimated",
+   "summary": "LVV:n vesilain mukainen päätös (nro 578/2026) kaapelin asentamisesta merenpohjaan Länsisatamassa; nähtävillä 18.11.–28.12.2026, valitusaika valitusosoituksen mukaan. Merenpohjan ruoppaus- ja kaivutyöt voivat samentaa vettä."
+  },
+  {
+   "source_id": "kunta_vantaa",
+   "title": "Myyrmäen ydinkeskustan suunnitelma (015200) ja Myyrmäen innovaatiokaavan kehityskuvaluonnos (015000)",
+   "url": "http://paatokset.vantaa.fi/ktwebscr/fileshow?doctype=3&docid=3503230",
+   "kunta": [
+    "Vantaa"
+   ],
+   "type": "asemakaava",
+   "action": "mielipide",
+   "published": "2026-11-18",
+   "deadline": "2026-12-17",
+   "deadline_confidence": "exact",
+   "summary": "Myyrmäen aseman ympäristön kehityssuunnitelma sekä Vapaalan–Myyrmäen–Kaivokselan innovaatiokaavan kehityskuvaluonnos. Laaja maankäytön tiivistäminen vaikuttaa hulevesiin ja Vantaanjoen valuma-alueeseen; mielipiteet 17.12.2026 mennessä."
+  },
+  {
+   "id": "f49612978422",
+   "source_id": "kunta_vantaa",
+   "title": "Ohtolankatu 17 (002563) asemakaavamuutosehdotus, Koivuhaka",
+   "url": "http://paatokset.vantaa.fi/ktwebscr/fileshow?doctype=3&docid=3503251",
+   "kunta": [
+    "Vantaa"
+   ],
+   "type": "asemakaava",
+   "action": "muistutus",
+   "published": "2026-11-18",
+   "deadline": "2026-12-17",
+   "deadline_confidence": "exact",
+   "summary": "Ohtolankatu 17:n asemakaavamuutos- ja tonttijaon muutosehdotus Koivuhaassa kuulutettu uudelleen verkkosivukatkon vuoksi, nähtävillä 18.11.–17.12.2026. Kaavat liittyvät veteen hulevesien hallinnan kautta."
+  },
+  {
+   "id": "9cb476f79e64",
+   "source_id": "kunta_vantaa",
+   "title": "Etelä-Koivurinne (002483) ja Tiilipojanlenkki 4 (002660), asemakaavamuutosehdotukset, Petikko",
+   "url": "http://paatokset.vantaa.fi/ktwebscr/fileshow?doctype=3&docid=3503260",
+   "kunta": [
+    "Vantaa"
+   ],
+   "type": "asemakaava",
+   "action": "muistutus",
+   "published": "2026-11-18",
+   "deadline": "2026-12-17",
+   "deadline_confidence": "exact",
+   "summary": "Etelä-Koivurinteen ja Tiilipojanlenkki 4:n asemakaavamuutosehdotukset kuulutettu uudelleen, nähtävillä 18.11.–17.12.2026. Kaavat liittyvät veteen hulevesien hallinnan kautta."
+  },
+  {
+   "source_id": "kunta_vihti",
+   "title": "Puistosuunnitelmaehdotus: Auringonkehrän leikkipaikka ja puistoraitit, Vihti",
+   "url": "https://vihti.oncloudos.com/cgi/DREQUEST.PHP?page=announcement&id=312E1E3CX0A9BX4FB7X99FFXDFD1AEFF5338",
+   "kunta": [
+    "Vihti"
+   ],
+   "type": "puistosuunnitelma",
+   "action": "muistutus",
+   "published": "2026-11-11",
+   "deadline": "2026-11-25",
+   "deadline_confidence": "exact",
+   "summary": "Ei liity veteen."
+  },
+  {
+   "id": "c999a93f6e04",
+   "source_id": "kunta_espoo",
+   "title": "Espoon yleiskaava 2060, kaavaehdotus nähtävillä",
+   "url": "https://www.espoo.fi/fi/hankkeet/espoon-yleiskaava-2060",
+   "kunta": [
+    "Espoo"
+   ],
+   "type": "yleiskaava",
+   "action": "muistutus",
+   "published": null,
+   "deadline": null,
+   "deadline_confidence": "unknown",
+   "summary": "Espoon yleiskaava 2060 -ehdotus ei ole vielä nähtävillä (tilanne 22.11.2026); lautakunta käsitteli tarkistetun ehdotuksen 14.10.2026 ja nähtäville tavoite alkuvuosi 2027. Yleiskaava ohjaa koko Espoon maankäyttöä, hulevesiä, rantoja ja viheryhteyksiä."
+  },
+  {
+   "source_id": "kunta_nurmijarvi",
+   "title": "Savikon aurinkovoimalan osayleiskaavaehdotus nähtävillä",
+   "url": "https://nurmijarvi10.oncloudos.com/kuulutus/202676657.PDF",
+   "kunta": [
+    "Nurmijärvi"
+   ],
+   "type": "yleiskaava",
+   "action": "muistutus",
+   "published": "2026-11-16",
+   "deadline": "2026-12-18",
+   "deadline_confidence": "exact",
+   "summary": "Noin 454 ha:n teollisen mittakaavan aurinkovoimalan osayleiskaavaehdotus kirkonkylän ja Rajamäen välissä valtatien 3 varrella; kaavaan sisältyy ojia ja vesienkäsittelyrakenteita, joten laajan alueen hulevedet ja valuma vesistöihin ovat keskeisiä. Yleisötilaisuus 3.12.2026."
+  },
+  {
+   "source_id": "kunta_nurmijarvi",
+   "title": "LVV:n päätös pilaantuneen maaperän ja pohjaveden puhdistamisesta, Punamullantie 5, Nurmijärvi (LVV-U/135156/2026)",
+   "url": "https://nurmijarvi10.oncloudos.com/kuulutus/202676696.PDF",
+   "kunta": [
+    "Nurmijärvi"
+   ],
+   "type": "ympäristölupa",
+   "action": "päätös",
+   "published": "2026-11-13",
+   "deadline": null,
+   "deadline_confidence": "unknown",
+   "summary": "Lupa- ja valvontaviraston ympäristönsuojelulain 136 §:n päätös pilaantuneen maaperän ja pohjaveden puhdistamisesta Nurmijärven kirkonkylässä; kuulutus nähtävillä 13.11.–21.12.2026. Koskee pohjaveden pilaantumista."
+  },
+  {
+   "source_id": "kunta_sipoo",
+   "title": "Ilmoitus lunastuslupahakemuksesta, Keravan Energia Oy, 110 kV voimansiirtojohtojen johtoalueet (MML 340833/03 04/2026)",
+   "url": "https://sipoofi.oncloudos.com/kuulutus/202669833.PDF",
+   "kunta": [
+    "Sipoo",
+    "Kerava"
+   ],
+   "type": "muu",
+   "action": "lausunto",
+   "published": "2026-11-13",
+   "deadline": "2026-12-22",
+   "deadline_confidence": "exact",
+   "summary": "Ei liity veteen."
+  },
+  {
+   "source_id": "kunta_mantsala",
+   "title": "Vikinpuiston puistosuunnitelma (vihersuunnitelma) nähtävillä",
+   "url": "https://mantsalad10.oncloudos.com/cgi/DREQUEST.PHP?page=announcement&id=202631579",
+   "kunta": [
+    "Mäntsälä"
+   ],
+   "type": "puistosuunnitelma",
+   "action": "muistutus",
+   "published": "2026-11-18",
+   "deadline": "2026-12-02",
+   "deadline_confidence": "exact",
+   "summary": "Mäntsälän Vikinpuiston vihersuunnitelma nähtävillä MRA 43 §:n mukaisesti; puiston rakenteet ja istutukset voivat vaikuttaa hulevesien hallintaan. Suunnitelma liitteenä https://mantsalad10.oncloudos.com/kuulutus/202631579.32219.PDF."
+  },
+  {
+   "source_id": "kunta_jarvenpaa",
+   "title": "Katu- ja puistosuunnitelmaehdotukset: Jartinkatu, Jartinkuja, Mäyräpuisto ja Saukkometsä (Mikonpelto II)",
+   "url": "https://www.jarvenpaa.fi/announcement/katu-ja-puistosuunnitelmaehdotukset-nahtavilla-3",
+   "kunta": [
+    "Järvenpää"
+   ],
+   "type": "katusuunnitelma",
+   "action": "muistutus",
+   "published": "2026-11-17",
+   "deadline": "2026-12-08",
+   "deadline_confidence": "exact",
+   "summary": "Mikonpelto II -yritysalueen katu- ja puistosuunnitelmaehdotukset nähtävillä 25.11.–8.12.2026; uusien katujen ja puistojen rakentaminen vaikuttaa hulevesien hallintaan."
+  },
+  {
+   "source_id": "kunta_riihimaki",
+   "title": "Riihimäen kaupungin rakennusjärjestysehdotus nähtävillä",
+   "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=3&docid=602050",
+   "kunta": [
+    "Riihimäki"
+   ],
+   "type": "rakennusjärjestys",
+   "action": "muistutus",
+   "published": "2026-11-19",
+   "deadline": "2026-12-21",
+   "deadline_confidence": "exact",
+   "summary": "Riihimäen uusi rakentamislain mukainen rakennusjärjestysehdotus on nähtävillä, muistutukset viimeistään 21.12.2026. Rakennusjärjestys sääntelee mm. hulevesien hallintaa, jätevesien käsittelyä haja-asutusalueella ja rakentamista ranta-alueilla."
+  },
+  {
+   "source_id": "kunta_riihimaki",
+   "title": "LVV:n YSL 64 §:n päätös, NG Nordic Finland Oy:n muovijalostamon tarkkailusuunnitelma, Kuulojankatu 1",
+   "url": "https://kunta2.riihimaki.fi/ktwebscr/fileshow?doctype=3&docid=600419",
+   "kunta": [
+    "Riihimäki"
+   ],
+   "type": "ympäristölupa",
+   "action": "päätös",
+   "published": "2026-11-11",
+   "deadline": "2026-12-18",
+   "deadline_confidence": "exact",
+   "summary": "Ei liity veteen."
+  },
+  {
+   "source_id": "kunta_loppi",
+   "title": "Ympäristöluvan muutoshakemus (YSL 89 §), Lopen Ampumaratayhdistys",
+   "url": "https://www.loppi.fi/ajankohtaista/kuulutukset/ymparistonsuojelulain-89-%c2%a7n-mukainen-ymparistoluvan-muutoshakemus-lopen-ampumaratayhdistys/",
+   "kunta": [
+    "Loppi"
+   ],
+   "type": "ympäristölupa",
+   "action": "muistutus",
+   "published": "2026-11-18",
+   "deadline": "2026-12-28",
+   "deadline_confidence": "exact",
+   "summary": "Lopen ampumaradan ympäristöluvan muutoshakemus: vallien valmistumisaikaa pidennetään vuoteen 2036, ratojen ampumasuuntia ja määrää muutetaan ja vallit korotetaan 6 metriin. Ampumaradan päästöt (lyijy) voivat vaikuttaa maaperään sekä pinta- ja pohjavesiin."
+  },
+  {
+   "source_id": "kunta_loppi",
+   "title": "Lopen kunnan rakennusjärjestys hyväksytty",
+   "url": "https://www.loppi.fi/ajankohtaista/kuulutukset/lopen-kunnan-rakennusjarjestys/",
+   "kunta": [
+    "Loppi"
+   ],
+   "type": "rakennusjärjestys",
+   "action": "päätös",
+   "published": "2026-11-19",
+   "deadline": null,
+   "deadline_confidence": "unknown",
+   "summary": "Lopen valtuusto hyväksyi uuden rakennusjärjestyksen 9.11.2026 (§ 50), voimaan 1.1.2027; nähtävillä 19.11.–21.12.2026. Rakennusjärjestys sääntelee mm. jätevesien käsittelyä, hulevesiä ja rantarakentamista."
+  },
+  {
+   "source_id": "kunta_hausjarvi",
+   "title": "Asemakaavamuutos vireille, Oitin korttelit 343, 344 ja 351 (Mäki-Sykärintie)",
+   "url": "https://www.hausjarvi.fi/ajankohtaista/kuulutukset/paatoksia-kaava-asioissa-6/#oitti",
+   "kunta": [
+    "Hausjärvi"
+   ],
+   "type": "asemakaava",
+   "action": "mielipide",
+   "published": "2026-11-07",
+   "deadline": null,
+   "deadline_confidence": "unknown",
+   "summary": "Hausjärven kunnanhallitus käynnisti 26.10.2026 asemakaavamuutoksen Oitin taajamassa Mäki-Sykärintien länsipuolella T-korttelien yhdistämiseksi yritysten tarpeisiin. Teollisuusalueen laajentaminen vaikuttaa hulevesiin ja mahdollisesti pohjaveteen; OAS:n nähtävilläoloa ei vielä kuulutettu."
+  }
+ ]
+}
