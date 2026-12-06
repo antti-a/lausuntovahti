@@ -74,5 +74,25 @@
       "action muistutus: +1",
       "kunta match"
     ]
+  },
+  {
+    "source_id": "evk_uusimaa",
+    "title": "Yleistiedoksianto päätöksestä: Maanrakennus Sjöberg Rallisprint -tapahtuma, Raasepori",
+    "url": "https://elinvoimakeskus.fi/documents/d/elinvoimakeskus/yleistiedoksianto_paatoksesta_maanrakennus_sjoberg_rallisprint_4-10-2026_uud_6756_2026-pdf",
+    "kunta": [],
+    "type": "muu",
+    "action": "päätös",
+    "published": "2026-08-24",
+    "deadline": "2026-09-30",
+    "deadline_confidence": "exact",
+    "summary": "Tien tilapäinen sulku rallia varten. Ei liity veteen.",
+    "id": "cd95aaf02a4a",
+    "first_seen": "2026-10-26",
+    "last_seen": "2026-10-26",
+    "score": -99,
+    "priority": "exclude",
+    "reasons": [
+      "exclude_keyword: ralli"
+    ]
   }
 ]
