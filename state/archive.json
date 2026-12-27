@@ -94,5 +94,155 @@
     "reasons": [
       "exclude_keyword: ralli"
     ]
+  },
+  {
+    "source_id": "lvv_kuulutukset",
+    "title": "Ämmässuon–Kulmakorven alueen vesien yhteistarkkailuohjelman päivityksen hyväksyminen (YSL 64–65 §), LVV-U/32179/2026",
+    "url": "https://lvv.fi/-/kuulutus-lvv-u-32179-2026-ymparistonsuojelulain-64-ja-65-n-mukainen-tarkkailusuunnitelman-paivitys-ammassuon-kulmakorven-vesien-yhteistarkkailu-espoo-ja-kirkkonummi",
+    "kunta": [
+      "Espoo",
+      "Kirkkonummi"
+    ],
+    "type": "muu",
+    "action": "muistutus",
+    "published": "2026-09-18",
+    "deadline": "2026-10-26",
+    "deadline_confidence": "exact",
+    "summary": "Ämmässuon jätekeskuksen ja Kulmakorven teollisuusalueen pinta- ja pohjavesien yhteistarkkailuohjelman päivitys; alue sijoittuu Espoonjoen ja Mankinjoen valuma-alueiden latvoille, joten tarkkailun kattavuus on vesiensuojelun kannalta keskeinen.",
+    "notes": "Kuulutus ja tarkkailuohjelma nähtävillä 18.9.–26.10.2026 LVV:n sivulla (lvv.fi estää WebFetchin, linkki poimittu kuulutus-PDF:stä). Vaihtoehtoiset linkit: https://kirkkonummi.oncloudos.com/kuulutus/2026149150.PDF ja https://www.espoo.fi/fi/artikkelit/kuulutus-ilmoitus-kuulutuksesta-ymparistonsuojelulain-64-ss-ja-65-ssn-mukainen-ammassuon-kulmakorven",
+    "id": "2d049d628791",
+    "first_seen": "2026-10-26",
+    "last_seen": "2026-10-26",
+    "score": 5,
+    "priority": "high",
+    "reasons": [
+      "water: vesi",
+      "action muistutus: +1",
+      "kunta match"
+    ]
+  },
+  {
+    "source_id": "kunta_helsinki_muut",
+    "title": "JMV-Research Oy, kelluvien talojen rakentaminen Verkkosaaren edustan merialueelle, vesilain mukainen hakemus (LVV-U/92000/2026)",
+    "url": "https://ytietopalvelu.lvv.fi/fi-FI/asia/3430908",
+    "kunta": [
+      "Helsinki"
+    ],
+    "type": "vesilupa",
+    "action": "muistutus",
+    "published": "2026-09-18",
+    "deadline": "2026-10-26",
+    "deadline_confidence": "exact",
+    "summary": "Vesilupahakemus kelluvien talojen rakentamiseksi Verkkosaaren (Kalasatama) edustan merialueelle Helsingissä; vaikuttaa vesialueeseen, rantaan ja vesirakentamisen aikaiseen veden laatuun.",
+    "id": "ca281bbd2c9b",
+    "first_seen": "2026-10-26",
+    "last_seen": "2026-10-26",
+    "score": 5,
+    "priority": "high",
+    "reasons": [
+      "water: vesi, vesilupa, vesilain",
+      "action muistutus: +1",
+      "kunta match"
+    ]
+  },
+  {
+    "source_id": "kunta_helsinki_muut",
+    "title": "Kluuvi: Töölönlahdenpuiston ja Makasiinipuiston puistosuunnitelmaehdotukset",
+    "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/kluuvi-toolonlahdenpuiston-ja-makasiinipuiston-puistosuunnitelmaehdotuksia-nahtavilla-14-27102026",
+    "kunta": [
+      "Helsinki"
+    ],
+    "type": "puistosuunnitelma",
+    "action": "muistutus",
+    "published": "2026-10-14",
+    "deadline": "2026-10-27",
+    "deadline_confidence": "exact",
+    "summary": "Puistosuunnitelmaehdotukset Töölönlahden rantapuistoon ja Makasiinipuistoon (lisää kasvillisuutta, polkujen uudelleenlinjaus); vaikuttaa Töölönlahden rantaan ja hulevesien imeyttämiseen.",
+    "id": "b21a98dbca48",
+    "first_seen": "2026-10-26",
+    "last_seen": "2026-10-26",
+    "score": 3,
+    "priority": "low",
+    "reasons": [
+      "water (summary only): hulevesi*",
+      "action muistutus: +1",
+      "kunta match",
+      "low_keyword: puistosuunnitelm*"
+    ]
+  },
+  {
+    "source_id": "kunta_helsinki_muut",
+    "title": "Pakila: Länsi-Pakilan katujen katusuunnitelmaluonnokset",
+    "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/pakila-lansi-pakilan-katujen-katusuunnitelmaluonnoksia-esilla-14-27102026",
+    "kunta": [
+      "Helsinki"
+    ],
+    "type": "katusuunnitelma",
+    "action": "mielipide",
+    "published": "2026-10-14",
+    "deadline": "2026-10-27",
+    "deadline_confidence": "exact",
+    "summary": "Katusuunnitelmaluonnokset Länsi-Pakilan kaduille Vantaanjoen valuma-alueella; katujen hulevesien hallinta ja johtaminen.",
+    "id": "8433e315ff84",
+    "first_seen": "2026-10-26",
+    "last_seen": "2026-10-26",
+    "score": 3,
+    "priority": "low",
+    "reasons": [
+      "water (summary only): *joen, hulevesi*, valuma-alue",
+      "action mielipide: +1",
+      "kunta match",
+      "low_keyword: katusuunnitelm*"
+    ]
+  },
+  {
+    "source_id": "kunta_helsinki_muut",
+    "title": "Suurmetsä ja Mellunkylä: Jakomäenbaanan katusuunnitelmaluonnos",
+    "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/suurmetsa-ja-mellunkyla-jakomaenbaanan-katusuunnitelmaluonnos-esilla-14-27102026",
+    "kunta": [
+      "Helsinki"
+    ],
+    "type": "katusuunnitelma",
+    "action": "mielipide",
+    "published": "2026-10-14",
+    "deadline": "2026-10-27",
+    "deadline_confidence": "exact",
+    "summary": "Pyöräbaanan katusuunnitelmaluonnos Jakomäen ja Mellunkylän välille; uudet päällystetyt alueet vaikuttavat hulevesiin.",
+    "id": "f8c35fc39fc8",
+    "first_seen": "2026-10-26",
+    "last_seen": "2026-10-26",
+    "score": 3,
+    "priority": "low",
+    "reasons": [
+      "water (summary only): hulevesi*",
+      "action mielipide: +1",
+      "kunta match",
+      "low_keyword: katusuunnitelm*"
+    ]
+  },
+  {
+    "source_id": "kunta_helsinki_muut",
+    "title": "Vartiokylä: katusuunnitelmaehdotuksia",
+    "url": "https://paatokset.hel.fi/fi/kuulutukset-ja-ilmoitukset/vartiokyla-katusuunnitelmaehdotuksia-nahtavilla-14-27102026",
+    "kunta": [
+      "Helsinki"
+    ],
+    "type": "katusuunnitelma",
+    "action": "muistutus",
+    "published": "2026-10-14",
+    "deadline": "2026-10-27",
+    "deadline_confidence": "exact",
+    "summary": "Katusuunnitelmaehdotuksia Vartiokylässä; katujen hulevesien hallinta.",
+    "id": "2539e6ff80a7",
+    "first_seen": "2026-10-26",
+    "last_seen": "2026-10-26",
+    "score": 3,
+    "priority": "low",
+    "reasons": [
+      "water (summary only): hulevesi*",
+      "action muistutus: +1",
+      "kunta match",
+      "low_keyword: katusuunnitelm*"
+    ]
   }
 ]
